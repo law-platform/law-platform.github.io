@@ -1,0 +1,82 @@
+/* 色・カード・ヘッダー・フッターは arthis などの style.css と同じ */
+:root {
+  --accent:      #2563eb;
+  --accent-soft: #eff6ff;
+  --border:      #e5e7eb;
+  --muted:       #4b5563;
+  --card-bg:     #ffffff;
+  --ink:         #111827;
+  --shadow:      0 1px 2px rgba(0,0,0,0.05);
+}
+*, *::before, *::after { box-sizing: border-box; }
+body { margin: 0; min-height: 100vh; background: #f9fafb; color: var(--ink); font-family: "Noto Sans JP", ui-sans-serif, system-ui, sans-serif; line-height: 1.5; }
+main { max-width: 48rem; margin: 0 auto; padding: 2rem 1rem 0; }
+main a { color: var(--accent); text-decoration: none; }
+main a:hover { text-decoration: underline; }
+h1 { margin: 0 0 1.5rem; font-size: 1.5rem; font-weight: 700; letter-spacing: 0.025em; }
+.card { margin: 0 0 20px; padding: 16px 20px; background: var(--card-bg); border: 1px solid var(--border); border-radius: 8px; box-shadow: var(--shadow); }
+
+/* トップ: データベースの一覧 */
+.sites { list-style: none; padding: 6px 20px; }
+.sites li { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 2px 20px; padding: 12px 0; }
+.sites li + li { border-top: 1px dashed var(--border); }
+.sites li > a, .sites .name { font-weight: 500; font-size: 1.0625rem; }
+.sites span:not(.name) { color: var(--muted); font-size: 0.875rem; }
+.sites span a + a { margin-left: 16px; }
+
+/* サイトポリシー */
+.terms { padding: 20px 24px; font-size: 0.9375rem; line-height: 1.8; }
+.terms h2 { margin: 28px 0 8px; font-size: 1.125rem; font-weight: 700; }
+.terms h2:first-child { margin-top: 0; }
+.terms p { margin: 0 0 12px; }
+.cites { margin: 0; padding: 0; list-style: none; }
+.cites li { display: grid; grid-template-columns: 1fr auto; align-items: center; gap: 0 12px; padding: 8px 0; border-top: 1px dashed var(--border); }
+.cite-name { grid-column: 1 / -1; font-size: 0.8125rem; color: var(--muted); }
+.cite-text { overflow-wrap: anywhere; font-size: 0.875rem; }
+.cites button { padding: 2px 12px; font: inherit; font-size: 0.8125rem; color: var(--accent); background: #fff; border: 1px solid var(--border); border-radius: 6px; cursor: pointer; }
+.cites button:hover { background: var(--accent-soft); }
+
+/* ── ヘッダー・フッター（全サイト共通） ── */
+/* 「本文へ移動」: ふだんは画面の外に置き、キーボードで選んだときだけ左上に出す（caseda と同じ） */
+.skip { position: absolute; left: -999px; top: 8px; background: #fff; padding: 8px 12px; border-radius: 6px; z-index: 60; }
+.skip:focus { left: 8px; }
+.lp-header { background-color: #002060; }
+.lp-header-inner {
+  display: flex;
+  align-items: stretch;
+  max-width: 1024px;
+  min-height: 3.25rem;
+  margin: 0 auto;
+}
+.lp-header .title-box { padding: 0.5rem 1rem 0 0.5rem; }
+.lp-header .lp-title,
+.lp-header .lp-subtitle { display: inline-block; margin: 0; line-height: 1; }
+.lp-header .lp-title { font-size: 2rem; font-weight: 600; }
+.lp-header .lp-title a { font-family: "HG教科書体"; font-weight: normal; }
+.lp-header .lp-subtitle {
+  font-size: 1.25rem;
+  font-weight: 400;
+  font-family: "Times New Roman";
+  font-style: italic;
+  margin-left: 1em;
+}
+.lp-header .lp-title a,
+.lp-header .lp-subtitle a { color: white; text-decoration: none; }
+
+.lp-footer {
+  margin-top: 3rem;
+  padding: 10px;
+  background-color: #fafafa;
+  color: #4a4a4a;
+  font-family: BlinkMacSystemFont, -apple-system, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, "Fira Sans", "Droid Sans", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-size: 1rem;
+  font-weight: 400;
+  line-height: 1.5;
+  text-align: center;
+}
+.lp-footer-inner { max-width: 960px; margin: 0 auto; }
+.lp-footer p { margin: 0; }
+.lp-footer p:not(:last-child) { margin-bottom: 1em; }
+.lp-footer a { color: #485fc7; text-decoration: none; }
+.lp-footer a:hover { color: #363636; }
+.lp-footer img { display: inline; height: auto; max-width: 100%; vertical-align: baseline; }

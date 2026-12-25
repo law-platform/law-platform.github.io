@@ -1,1 +1,14 @@
-# law-platform.github.io
+# 法律情報基盤
+
+法律情報基盤の全体のトップページと、全サイト共通のサイトポリシー。GitHub Pages で https://law-platform.github.io/ に公開する。
+
+## 構成
+
+```
+index.html   トップページ（各データベースへのリンク）
+terms.html   サイトポリシー（データベースごとの引用方法を含む。/terms でも開く）
+style.css    スタイル（色・ヘッダー・フッターは各サイトと同じ）
+```
+
+変換プログラムはなく、これらのファイルを直接編集する。
+データベースを足したときは、index.html の一覧と terms.html の引用方法の両方に足す。
