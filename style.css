@@ -29,12 +29,10 @@ h1 { margin: 0 0 1.5rem; font-size: 1.5rem; font-weight: 700; letter-spacing: 0.
 .terms h2 { margin: 28px 0 8px; font-size: 1.125rem; font-weight: 700; }
 .terms h2:first-child { margin-top: 0; }
 .terms p { margin: 0 0 12px; }
-.cites { margin: 0; padding: 0; list-style: none; }
-.cites li { display: grid; grid-template-columns: 1fr auto; align-items: center; gap: 0 12px; padding: 8px 0; border-top: 1px dashed var(--border); }
-.cite-name { grid-column: 1 / -1; font-size: 0.8125rem; color: var(--muted); }
-.cite-text { overflow-wrap: anywhere; font-size: 0.875rem; }
-.cites button { padding: 2px 12px; font: inherit; font-size: 0.8125rem; color: var(--accent); background: #fff; border: 1px solid var(--border); border-radius: 6px; cursor: pointer; }
-.cites button:hover { background: var(--accent-soft); }
+.cite { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 12px; }
+.cite-text { overflow-wrap: anywhere; }
+.cite button { padding: 2px 12px; font: inherit; font-size: 0.8125rem; color: var(--accent); background: #fff; border: 1px solid var(--border); border-radius: 6px; cursor: pointer; }
+.cite button:hover { background: var(--accent-soft); }
 
 /* ── ヘッダー・フッター（全サイト共通） ── */
 /* 「本文へ移動」: ふだんは画面の外に置き、キーボードで選んだときだけ左上に出す（caseda と同じ） */

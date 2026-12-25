@@ -34,13 +34,7 @@
   <p>本プロジェクトを維持・推進していくためにも、本データベースを利用して成果が得られた場合には、その成果の公表に当たって、本データベースを利用した旨を明記してください。本データベースの利用事例は、社会科学研究資料における電子化についての理解・発展につながっていきますので、ご協力のほど、よろしくお願いいたします。</p>
 
   <h2 id="cite">引用方法</h2>
-  <ul class="cites">
-    <li><span class="cite-name">条文沿革データベース</span><span class="cite-text">佐野智也「法律情報基盤」https://law-platform.github.io/arthis/<span class="cite-date"></span></span><button type="button">コピー</button></li>
-    <li><span class="cite-name">明治法律辞書検索</span><span class="cite-text">佐野智也「法律情報基盤」https://law-platform.github.io/juridic/<span class="cite-date"></span></span><button type="button">コピー</button></li>
-    <li><span class="cite-name">SCAPIN-DB</span><span class="cite-text">佐野智也「法律情報基盤」https://law-platform.github.io/scapin/<span class="cite-date"></span></span><button type="button">コピー</button></li>
-    <li><span class="cite-name">法律新聞</span><span class="cite-text">佐野智也「法律情報基盤」https://law-platform.github.io/shinbun/<span class="cite-date"></span></span><button type="button">コピー</button></li>
-    <li><span class="cite-name">裁判例デジタルアーカイブ</span><span class="cite-text">佐野智也「法律情報基盤」https://caselaw-archive.caselaw-archive-site.workers.dev/<span class="cite-date"></span></span><button type="button">コピー</button></li>
-  </ul>
+  <p class="cite"><span class="cite-text">佐野智也「法律情報基盤」https://law-platform.github.io/<span class="cite-date"></span></span><button type="button">コピー</button></p>
 
   <h2>免責事項について</h2>
   <p>本サイトからリンクやバナーなどによって他のサイトに移動された場合、移動先サイトで提供される情報、サービス等について一切の責任を負いません。</p>
@@ -69,9 +63,9 @@
 <script>
 (function () {
   var d = new Date(), date = '（' + d.getFullYear() + '年' + (d.getMonth() + 1) + '月' + d.getDate() + '日閲覧）';
-  document.querySelectorAll('.cites li').forEach(function (li) {
-    var t = li.querySelector('.cite-text'), b = li.querySelector('button');
-    li.querySelector('.cite-date').textContent = date;
+  document.querySelectorAll('.cite').forEach(function (p) {
+    var t = p.querySelector('.cite-text'), b = p.querySelector('button');
+    p.querySelector('.cite-date').textContent = date;
     function done(ok) {
       if (!ok) getSelection().selectAllChildren(t);   // 写せないときは選択だけしておく
       b.textContent = ok ? 'コピーしました' : '選択しました';
